@@ -76,8 +76,8 @@ escolha do modelo.
 
 ## Prints
 
-![Painel](prints/painel.png)
-![Conversa com os dados](prints/conversa.png)
+![Painel](prints/painel.svg)
+![Conversa com os dados](prints/conversa.svg)
 
 ## Estrutura
 
